@@ -1,0 +1,47 @@
+【一、为什么要整个文件夹一起传】
+照片和 index.html 放在同一个网站下（同源），链接里的图片才加载得出来、也最稳定。
+单独把 index.html 上传、照片放别的地方，容易出现照片不显示或加载慢。
+
+【二、上传到 GitHub Pages（免费、长期有效）】
+1. 登录 github.com，右上角 + → New repository
+2. 仓库名随便起，例如 starlight-tree，选择 Public，点 Create
+3. 进入仓库，点 Add file → Upload files
+4. 把本文件夹里的 【index.html】和【照片文件夹】一起拖进去，点 Commit changes
+5. 点仓库上方 Settings → 左侧 Pages
+6. Source 选择 Deploy from a branch，Branch 选 main，目录选 / (root)，点 Save
+7. 等 1～2 分钟，页面顶部会出现你的网址：
+   https://你的用户名.github.io/starlight-tree/
+   这个网址就是你发给朋友的链接
+
+【三、换照片/换版本怎么更新】
+在你的电脑上改好新文件，回到仓库 → Add file → Upload files，把同名文件覆盖上传，
+等一两分钟链接还是原来那条，内容自动变成新的。
+
+【四、链接加祝福参数（可选）】
+网址后面加 ? 开头的参数，例如：
+  https://你的用户名.github.io/starlight-tree/?text=圣诞快乐啊&wish=平安喜乐&wishes=1
+  https://你的用户名.github.io/starlight-tree/?text=圣诞快乐&photos=photo1.jpg|photo2.jpg
+参数说明：
+  text          开场粒子字
+  wish          心愿挂牌文字（同时加 wishes=1 才会显示挂牌）
+  title         水晶球券主标题
+  signature     券的副标题/署名
+  gift=image    水晶球改成图片
+  secret        图片地址（配合 gift=image）
+  photos        照片星环，多张用 | 分隔，写文件名即可（如 photo1.jpg|photo2.jpg）
+  polaroids=1   打开拍立得照片挂饰
+  comets=1      绕树流星环
+  pool=1        树底星尘池
+  sleigh=1      驯鹿雪橇剪影
+
+【五、发给朋友时的两个提醒】
+1. 别用微信内置浏览器打开，用 Safari / Chrome，否则摄像头手势会被拦。
+2. 打开后要点“允许使用摄像头”，打响指、张掌手势才会生效。
+
+【六、常见问题】
+Q: 打开是空白/只有黑屏？
+A: 大概率是浏览器太旧或关了硬件加速，换 Chrome 最新版；手机用系统自带浏览器。
+Q: 照片不显示？
+A: 检查文件名是否和链接里写的一致，且照片确实上传到了同一个仓库。
+Q: 想删掉网页？
+A: 仓库 Settings 最下方 Delete this repository，链接即刻失效。
